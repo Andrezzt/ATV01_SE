@@ -1,0 +1,1 @@
+Alterna entre cores, usa as cores do RGB para gerar novas cores

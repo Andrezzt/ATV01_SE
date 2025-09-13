@@ -1,0 +1,1 @@
+Enquanto estiver pressionando o botão o LED vermelho acende e quando solta o LED verde acende
